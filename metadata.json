@@ -1,0 +1,6 @@
+{
+  "name": "VentoSerra — Central Pré-Pedal",
+  "description": "Central de monitoramento meteorológico e decisão pré-pedal para ciclismo e MTB com análise estruturada via Gemini e arquitetura completa para Raspberry Pi 3B+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
